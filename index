@@ -1,0 +1,169 @@
+<!DOCTYPE html><html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GreenLeaf Energy & Consulting_MZ</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Poppins',sans-serif;background:#f5f7f6;color:#333}
+
+header{background:#0a5c3b;color:white;position:sticky;top:0;z-index:1000}
+nav{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:16px}
+nav h1{display:flex;align-items:center;gap:10px;font-size:22px}
+nav img{height:40px}
+nav ul{display:flex;gap:25px;list-style:none}
+nav a{color:white;text-decoration:none;font-weight:500}
+nav a:hover{opacity:.8}
+
+.hero{
+height:90vh;
+background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),url('https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;background-position:center;
+display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:white;padding:20px}
+.hero h2{font-size:52px;margin-bottom:15px}
+.hero p{max-width:750px;margin-bottom:30px;font-size:18px}
+
+.btn{background:#1dbf73;border:none;padding:15px 32px;border-radius:6px;color:white;font-size:16px;cursor:pointer}
+.btn:hover{background:#18a864}
+
+.container{max-width:1200px;margin:auto;padding:90px 20px}
+.section-title{text-align:center;font-size:36px;color:#0a5c3b;margin-bottom:60px}
+
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.about-grid img{width:100%;border-radius:12px}
+
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:25px;margin-top:50px}
+.stat{background:white;padding:30px;border-radius:10px;text-align:center;box-shadow:0 5px 15px rgba(0,0,0,.08)}
+.stat h3{font-size:32px;color:#0a5c3b}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:25px}
+.card{background:white;border-radius:12px;padding:22px;box-shadow:0 6px 20px rgba(0,0,0,.08);transition:.3s}
+.card:hover{transform:translateY(-6px)}
+.card img{width:100%;height:180px;object-fit:cover;border-radius:8px;margin-bottom:15px}
+.card h3{color:#0a5c3b;margin-bottom:8px}
+
+.process{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:25px}
+.step{background:#eef6f1;padding:25px;border-radius:10px}
+
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.gallery img{width:100%;height:200px;object-fit:cover;border-radius:10px}
+
+.cta{
+background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),url('https://images.unsplash.com/photo-1509395176047-4a66953fd231?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;background-position:center;color:white;text-align:center;padding:100px 20px}
+
+footer{background:#0a5c3b;color:white;text-align:center;padding:30px}
+
+.whatsapp{
+position:fixed;bottom:20px;right:20px;background:#25D366;color:white;padding:15px 18px;border-radius:50px;text-decoration:none;font-size:18px;box-shadow:0 5px 15px rgba(0,0,0,.3)}
+
+@media(max-width:900px){
+.hero h2{font-size:36px}
+.about-grid{grid-template-columns:1fr}
+}
+</style></head><body><header>
+<nav>
+<h1>
+<img src="/images/logotipo.jpg">
+GreenLeaf Energy
+</h1><ul>
+<li><a href="#about">Empresa</a></li>
+<li><a href="#services">Serviços</a></li>
+<li><a href="#projects">Projectos</a></li>
+<li><a href="#biogas">Biodigestores</a></li>
+<li><a href="#gallery">Galeria</a></li>
+<li><a href="#contact">Contacto</a></li>
+</ul>
+</nav>
+</header><section class="hero">
+<h2>Soluções Avançadas em Energias Renováveis</h2>
+<p>A GreenLeaf Energy & Consulting_MZ desenvolve projectos de biomassa, biogás e tecnologias sustentáveis para transformar resíduos orgânicos em energia limpa, fertilizantes e desenvolvimento sustentável.</p>
+<button class="btn">Falar no WhatsApp</button>
+</section><section id="about" class="container">
+<h2 class="section-title">Sobre a GreenLeaf Energy</h2><div class="about-grid"><img src="/images/logotipo.jpg"><div>
+<p><strong>GreenLeaf Energy & Consulting_MZ</strong> é uma startup focada no desenvolvimento de tecnologias sustentáveis para produção de energia limpa e valorização de resíduos orgânicos.</p><br><p>A empresa desenvolve soluções através de <strong>biodigestores, biogás, biomassa e produção de fertilizantes orgânicos</strong>, promovendo economia circular e sustentabilidade ambiental.</p><br><p>O objectivo da empresa é tornar-se uma referência em Moçambique na produção de energia renovável e biofertilizantes.</p></div>
+</div><div class="stats">
+<div class="stat">
+<h3>100%</h3>
+<p>Energia limpa</p>
+</div><div class="stat">
+<h3>Biogás</h3>
+<p>Energia a partir de resíduos</p>
+</div><div class="stat">
+<h3>Orgânico</h3>
+<p>Produção de biofertilizantes</p>
+</div><div class="stat">
+<h3>Sustentável</h3>
+<p>Impacto ambiental positivo</p>
+</div>
+</div></section><section id="services" class="container">
+<h2 class="section-title">Serviços</h2><div class="cards"><div class="card">
+<img src="/images/enegia por biomassa.webp" width="120x">
+<h3>Energia por Biomassa</h3>
+<p>Produção de energia renovável utilizando resíduos agrícolas e florestais.</p>
+</div><div class="card">
+<img src="/images/biodigestor.jpg"width="120x">
+<h3>Biodigestores</h3>
+<p>Construção e dimensionamento de biodigestores para produção de biogás e fertilizantes orgânicos.</p>
+</div><div class="card">
+<img src="/images/estercos.jpg" widht="120x"
+<h3>Produção de Biogás</h3>
+<p>Transformação de resíduos orgânicos e estercos bovinos em energia limpa.</p>
+</div><div class="card">
+<img src="/images/biofertilizante.webp" widht ="120x">
+<h3>Biofertilizantes</h3>
+<p>Produção de fertilizantes orgânicos a partir de estercos bovinos e resíduos orgânicos.</p>
+</div><div class="card">
+<img src="/images/fogão.jpg" width="120x">
+<h3>Fogões Melhorados</h3>
+<p>Desenvolvimento e promoção de fogões melhorados de alta eficiência energética, que reduzem o consumo de lenha, diminuem a emissão de fumo e contribuem para a proteção ambiental e saúde das comunidades.</p>
+</div>
+
+</div></div>
+</section><section id="biogas" class="container">
+<h2 class="section-title">Tecnologia de Biodigestores</h2><div class="process"><div class="step">
+<h3>1. Coleta de Resíduos</h3>
+<p>Resíduos orgânicos e estercos bovinos são recolhidos para alimentar o biodigestor.</p>
+</div><div class="step">
+<h3>2. Digestão Anaeróbica</h3>
+<p>No biodigestor os microrganismos transformam os resíduos em biogás.</p>
+</div><div class="step">
+<h3>3. Produção de Biogás</h3>
+<p>O gás produzido pode ser utilizado para cozinhar, gerar energia ou aquecimento.</p>
+</div><div class="step">
+<h3>4. Biofertilizante</h3>
+<p>O resíduo final torna-se fertilizante orgânico rico em nutrientes.</p>
+</div></div></section><section id="projects" class="container">
+<h2 class="section-title">Projectos Sustentáveis</h2><div class="cards"><div class="card">
+<img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=900&q=80">
+<h3>Energia Renovável</h3>
+<p>Implementação de soluções energéticas sustentáveis para empresas e comunidades.</p>
+</div><div class="card">
+<img src="/images/sist biogas.webp" width="120x">
+<h3>Biogás Rural</h3>
+<p>Sistemas de biogás para fazendas e comunidades rurais.</p>
+</div><div class="card">
+<img src="/images/absorvedor.jpg" width="100x">
+<h3>Desintoxicação de Gases Poluentes</h3>
+<p>Projeto inovador desenvolvido para reduzir gases poluentes provenientes de escapes veiculares e chaminés industriais, utilizando materiais orgânicos acessíveis em todo o país para filtrar e diminuir impactos ambientais.</p>
+</div><div class="card">
+<img src="/images/sustentável agricultura.webp" width="120x">
+<h3>Agricultura Sustentável</h3>
+<p>Uso de biofertilizantes para aumentar produtividade agrícola.</p>
+</div></div></section><section id="gallery" class="container">
+<h2 class="section-title">Galeria</h2><div class="gallery">
+<img src="/images/Screenshot_20260318-101928.jpg"widht="120x">
+<img src="/images/Screenshot_20260318-101945.jpg"widht="120x">
+<img src="/images/Screenshot_20260318-102005.jpg"widht="120x
+</div></section><section class="cta">
+<h2>Construindo o Futuro da Energia em Moçambique</h2>
+<p>Transformamos resíduos orgânicos em energia limpa, fertilizantes e desenvolvimento sustentável.</p>
+</section><section id="contact" class="container">
+<h2 class="section-title">Contacto</h2><p><strong>Telefone / WhatsApp:</strong> +258 87 668 9449</p>
+<p><strong>Email:</strong> greenleafenergy@email.com</p>
+<p><strong>Localização:</strong> Maputo, Moçambique</p></section><footer>
+<p>© 2026 GreenLeaf Energy & Consulting_MZ</p>
+</footer><a class="whatsapp" href="https://wa.me/258876689449" target="_blank">💬 WhatsApp</a>
+
+</body>
+</html>
